@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__15966d30-d6ba-4dc9-a145-d01b8e03ec85__download_file_content",
+      "mcp__15966d30-d6ba-4dc9-a145-d01b8e03ec85__search_files",
+      "mcp__15966d30-d6ba-4dc9-a145-d01b8e03ec85__read_file_content",
+      "mcp__15966d30-d6ba-4dc9-a145-d01b8e03ec85__list_recent_files",
+      "mcp__15966d30-d6ba-4dc9-a145-d01b8e03ec85__get_file_metadata",
+      "mcp__github__search_code"
+    ]
+  }
+}
